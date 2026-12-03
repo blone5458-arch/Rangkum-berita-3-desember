@@ -1,3 +1,9 @@
+![make.fun badge](https://make.fun/badge/news-image-20261203.svg)
+
+![rank](https://make.fun/badge/news-image-20261203/blone5458-arch/Rangkum-berita-3-desember/rank.svg)
+
+![reward](https://make.fun/badge/news-image-20261203/blone5458-arch/Rangkum-berita-3-desember/reward.svg)
+
 # Sum up 3 December 2026's world news in one image
 
 Entry program for the make.fun bounty
